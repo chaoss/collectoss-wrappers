@@ -1,6 +1,7 @@
-# collectoss-wrappers
+# Binary File Wrappers for CollectOSS integration
 
 [![Python wrapper tests](https://github.com/chaoss/collectoss-wrappers/actions/workflows/unittests.yml/badge.svg)](https://github.com/chaoss/collectoss-wrappers/actions/workflows/unittests.yml)
+[![codecov](https://codecov.io/github/chaoss/collectoss-wrappers/graph/badge.svg?token=MNQQB2ENUQ)](https://codecov.io/github/chaoss/collectoss-wrappers)
 
 Python wrappers for the binaries that [CollectOSS](https://github.com/chaoss/CollectOSS) runs during data collection.
 
