@@ -14,9 +14,9 @@ If you discover a security vulnerability in one of the wrappers, please report i
 
 ### Scope
 
-This policy covers the code in this repository: how a wrapper downloads, verifies, caches and runs its binary, its Python API, and the CI workflows.
+This policy covers only the wrapper layer: how a wrapper downloads, verifies, caches and runs its binary.
 
-A vulnerability in a wrapped binary itself, for example in `disclosure`, belongs to that project. Please contact its maintainers privately instead of opening a public issue: for `disclosure`, reach out on the CHAOSS Slack in `#data-ai-disclosure-detection`. If you are not sure where it belongs, report it here and we will route it.
+A vulnerability in a wrapped binary itself, for example in `disclosure`, belongs to that project. Please contact its maintainers privately instead of opening a public issue: for `disclosure`, reach out on the CHAOSS Slack in `#data-ai-disclosure-detection`.
 
 ### Responsible Disclosure Guidelines
 
